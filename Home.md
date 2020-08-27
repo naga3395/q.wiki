@@ -1,4 +1,5 @@
 Dear Sir/Madam,
+
 I am an energetic person with strong networking skills and discipline in carrying out any work to achieve the goals of the company.
 My background in marketing management provided me with knowledge about the various processes of planning, organizing, directing, and controlling activities to achieve organizational goals effectively and efficiently by using organizational resources. As well as various types of marketing and skills in persuading, promoting, and selling service products as well as how to maintain good relations with customers or customers.
 I hope to provide my knowledge, skills and commitment to your innovative company. As a Marketing student, majoring in Management, I have been equipped with impoant knowledge that comes along with positions related to marketing, marketing mix, product sales, sales promotions, adveising, informing and providing value to customers, and others.
